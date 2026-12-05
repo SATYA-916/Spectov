@@ -1,0 +1,14 @@
+{
+  "name": "nexus-webintentos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEXUS — Intent-native business operating platform (SpectoV National Hackathon 2026 | SNH-WD-05)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test:e2e": "npm --prefix backend run test:e2e"
+  }
+}
